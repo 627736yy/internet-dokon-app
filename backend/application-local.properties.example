@@ -1,2 +1,3 @@
 # src/main/resources/application-local.properties ga nusxa oling
 spring.datasource.password=YOUR_DB_PASSWORD
+app.jwt.secret=CHANGE_ME_AT_LEAST_32_BYTES_LONG_RANDOM_STRING
