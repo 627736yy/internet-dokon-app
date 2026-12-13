@@ -1,0 +1,2 @@
+# src/main/resources/application-local.properties ga nusxa oling
+spring.datasource.password=YOUR_DB_PASSWORD
